@@ -1,0 +1,6 @@
+# Files to be ignored when pushing to remote repository
+node_modules
+dental-cliniqueue-firebase-adminsdk-fbsvc-0533a6b87c.json
+.env
+dental-cliniqueue-af73f-firebase-adminsdk-fbsvc-265868fff6.json
+package-lock.json
